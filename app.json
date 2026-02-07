@@ -4,6 +4,7 @@
     "slug": "app-04",
     "version": "1.0.0",
     "orientation": "portrait",
+    "scheme": "app04",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
     "newArchEnabled": true,
